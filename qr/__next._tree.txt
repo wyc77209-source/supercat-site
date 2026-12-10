@@ -1,5 +1,5 @@
-:HL["/supercat-site/_next/static/chunks/1_b-jxx41wbw3.css","style"]
+:HL["/supercat-site/_next/static/chunks/0ilkz8oir_l9k.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"qr","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"(en)","h":112,"c":"$Q2"}]]
-0:{"b":"C-H1qk3XLW1SrS8ru4KUC","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"-0pcuQkbmeHnweS97tlgU","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
