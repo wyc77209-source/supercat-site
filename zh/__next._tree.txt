@@ -1,4 +1,4 @@
 :HL["/supercat-site/_next/static/chunks/0ilkz8oir_l9k.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"zh","h":112,"c":"$Q2"}]]
-0:{"b":"dr53p9Ry-Q-I9v09a6Ixd","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"zGeg2ttzQ9-NyNVz-_GCH","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
